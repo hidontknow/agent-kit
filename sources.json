@@ -15,61 +15,61 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/animate",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:9ed1cb9472ac6d83549ab0714eddb7ee3b123b19d1ea7982a837aaac4cac02d8",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/animate-expo": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/animate-expo",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:d058dfdb745b5e361548796caa7c5753fb40630ec85c03d2dab10146bf612215",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/animation-performance": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/animation-performance",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:522ba92abc2c1159f289b6c5da4dd68fe14bfd456e91d54e3d56708ebbe7eb92",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/animation-vocabulary": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/animation-vocabulary",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:ce133cba7c0b4538ebb511695de687a8b43601cb5eee1249d7bbf153ec5ff00d",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/apple-design": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/apple-design",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:1900b9ad2df87d469a93a152f3823e0ad3ae81337b0bc900acd54366bbf21f2a",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/ask-sonner": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/ask-sonner",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:809f54290a5efa5e6fc1bf89aa9a2dfa68bef56fdb1d7a188feda65eab46fe1d",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/book-to-skill": {
       "repo": "https://github.com/virgiliojr94/book-to-skill",
@@ -105,21 +105,21 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/break-ui",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:6cb4cbf0aeb953d4ec9df20d4762badeb548af76ca1d30fa0da360cd435540f3",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/choreograph": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/choreograph",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:e86f18723973a04ff29b2a708b57ee4a17b4696549fb7b915dc897bf136b9c64",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/chrome-extensions": {
       "repo": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -165,51 +165,51 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/emil-design-eng",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:affe7d211378e3af446572c5e73e687121b26e912a8449ea5aea2b33599c8811",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/find-animation-opportunities": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/find-animation-opportunities",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:1e4ecbc58e6dc912414403cefe5ab60657db84fa4d93dbfc5ec38ec1da537785",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/gestures": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/gestures",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "hash": "sha256:c462140ddd0731f11e75443a9cb8b1ba3c8aaa9086465ca9b3eac14386bc1eb8",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "hash": "sha256:0596c716b477ad56652ed4c95bf3d87b24d614227c432e8c6348357cc7bee4ea",
       "license": "MIT",
       "addedAt": "2026-11-08",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/gpui-kit": {
       "repo": "https://github.com/longbridge/gpui-kit",
       "ref": "main",
       "path": "skills/gpui-kit",
-      "commit": "26f923893d6297ce09b53d8b6f1eff8b1ed42920",
+      "commit": "c7bdd8a243b06a0649501af4d7bfffef3d63317a",
       "hash": "sha256:d14eecc90199bd2a9eb21c19adf8efb14ca37dff559ae11fdfad315b3c47b1c6",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/gpui-kit-design-guides": {
       "repo": "https://github.com/longbridge/gpui-kit",
       "ref": "main",
       "path": "skills/gpui-kit-design-guides",
-      "commit": "26f923893d6297ce09b53d8b6f1eff8b1ed42920",
+      "commit": "c7bdd8a243b06a0649501af4d7bfffef3d63317a",
       "hash": "sha256:6455128a4503a36cdfaf47a2b7e86c54e599600132e76a6575d08ee3f0536703",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/humanizer": {
       "repo": "https://github.com/blader/humanizer",
@@ -232,11 +232,11 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/improve-animations",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:73928feb8f7aef251b69600b0ff97bad3b6e36157fc7a9b6030035671745612a",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/json-canvas": {
       "repo": "https://github.com/kepano/obsidian-skills",
@@ -272,21 +272,21 @@
       "repo": "https://github.com/google/skills",
       "ref": "main",
       "path": "skills/developers/migrate-to-rust",
-      "commit": "f2e883f30550262efce371c9b7ce5dd700ab4426",
+      "commit": "b9e7e9e6cded748c521062d531bf2194f2ebed68",
       "hash": "sha256:0ca563d0657a50636c7f00e7e4c71cad4ed3e6bd80ab7d0c6434d5129c1691af",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-11-30",
       "license": "Apache-2.0"
     },
     "skill/mobile-native": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/mobile-native",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:e7e77032273082652f728f9ebbd8e450ea38e6ef67262263f3c2a743ff905301",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/modern-web-guidance": {
       "repo": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -302,21 +302,21 @@
       "repo": "https://github.com/longbridge/nsh",
       "ref": "main",
       "path": "skills/nsh",
-      "commit": "3a394b71dde243bf215cd15cc7b989e3b183c120",
-      "hash": "sha256:bdcae7be58f8bae3c76b02c867cfe5977c72f0bd04d255541d52d0452f7c4b54",
+      "commit": "8e874a1b8ab1fc851683126927d61b71ea3eec54",
+      "hash": "sha256:2ac690f82058ef730034e1b330bebc56d20517c20ab75a5ca34484f8c30c15df",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/nsh-design-guides": {
       "repo": "https://github.com/longbridge/nsh",
       "ref": "main",
       "path": "skills/nsh-design-guides",
-      "commit": "3a394b71dde243bf215cd15cc7b989e3b183c120",
-      "hash": "sha256:88389edd3003de04487e3c86fb213470eed60646a9c9ccb86bb2d082ac79bff3",
+      "commit": "8e874a1b8ab1fc851683126927d61b71ea3eec54",
+      "hash": "sha256:8a19cb5171a4d1273f6ad0bb0bc2fa16d9bea158e78f3c1f5c73e484ad8092d4",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/obsidian-bases": {
       "repo": "https://github.com/kepano/obsidian-skills",
@@ -362,41 +362,41 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/pick-ui-library",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-      "hash": "sha256:243506e4b7863267ca2a859930f2a7f27e4997bba8fe00c220f65aaec200e3b6",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "hash": "sha256:a27a396df2dbec4962e1111c028897937bde4a9a45b1ac0e0a273df82fabe7b0",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/prototype": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/prototype",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:fb03950c42e9894dc5ebed0fe106294fe220e4fc770b790929dd3643cf7e45db",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/remove-animations": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/remove-animations",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:fa25b7ac76e9d146b41cce0f8c9a72414beea7f8bc4a7ae78dcf56b1557e48ca",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/review-animations": {
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/review-animations",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:49bb0ae215623f12f8fb5fe3890a423b800aecf721d7457588114a0b223e21a4",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/sag": {
       "repo": "https://github.com/Zleap-AI/SAG-Wiki",
@@ -422,41 +422,41 @@
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-checking",
-      "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58",
+      "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437",
       "hash": "sha256:5336149c76e4a19621c272b3e341f3767e755e3186825b02d527e25a9b046d99",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/solidcraft-editing": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-editing",
-      "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58",
-      "hash": "sha256:a911e00778be0821da90c3134bb26ef26ac43a0fddb964c72cef61af00605d94",
+      "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437",
+      "hash": "sha256:f6fe5f5ecf0c60e76e10502e80535ceaf7bce4428db2f6261fc49b7e914fe8f3",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/solidcraft-mechanisms": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-mechanisms",
-      "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58",
-      "hash": "sha256:1981c1707ffc04bca3cd57231263d32b478aa34808b321d86ac51eeebe226b62",
+      "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437",
+      "hash": "sha256:cd1cd268cda37ae299e5a7dd9d96c6fef19cbabf0ab5f26b92034c3574842c01",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/solidcraft-modeling": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-modeling",
-      "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58",
-      "hash": "sha256:c521c2b8d2aa6a1e1eeb81d7132bb0ce4843ac8cf319de144fc2dbf014f2b5f6",
+      "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437",
+      "hash": "sha256:da61ffbed5778ac6be4a99b8e8f244b41748ddc8cb034f06fc29bb75c30e1d36",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-30"
     },
     "skill/untangle-codebase": {
       "repo": "https://github.com/caldoai/skills",
@@ -481,11 +481,11 @@
       "repo": "https://github.com/emilkowalski/skills",
       "ref": "main",
       "path": "skills/write-swift",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "hash": "sha256:b6c2ec2df53732a9ee23eaa161dc15046503a0ca5b27d3de8a02a8d2ee5126a0",
       "license": "MIT",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-11-30"
     },
     "skill/wxjava-integration-guide": {
       "repo": "https://github.com/binarywang/WxJava",

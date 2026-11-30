@@ -43,7 +43,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -66,7 +66,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate-expo",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -89,7 +89,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-performance",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -112,7 +112,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-vocabulary",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -135,7 +135,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/apple-design",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -158,7 +158,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/ask-sonner",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -203,7 +203,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/break-ui",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -226,7 +226,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/choreograph",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -361,7 +361,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/emil-design-eng",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -384,7 +384,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/find-animation-opportunities",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -399,7 +399,7 @@
       "id": "skill/gestures",
       "type": "skill",
       "name": "gestures",
-      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
       "tags": [],
       "origin": "collected",
       "path": "skills/gestures",
@@ -407,7 +407,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/gestures",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "26f923893d6297ce09b53d8b6f1eff8b1ed42920"
+        "commit": "c7bdd8a243b06a0649501af4d7bfffef3d63317a"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "26f923893d6297ce09b53d8b6f1eff8b1ed42920"
+        "commit": "c7bdd8a243b06a0649501af4d7bfffef3d63317a"
       },
       "targets": [
         "claude-code",
@@ -498,7 +498,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/improve-animations",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "f2e883f30550262efce371c9b7ce5dd700ab4426"
+        "commit": "b9e7e9e6cded748c521062d531bf2194f2ebed68"
       },
       "targets": [
         "claude-code",
@@ -613,7 +613,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/mobile-native",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "3a394b71dde243bf215cd15cc7b989e3b183c120"
+        "commit": "8e874a1b8ab1fc851683126927d61b71ea3eec54"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "3a394b71dde243bf215cd15cc7b989e3b183c120"
+        "commit": "8e874a1b8ab1fc851683126927d61b71ea3eec54"
       },
       "targets": [
         "claude-code",
@@ -797,7 +797,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/pick-ui-library",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -820,7 +820,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/prototype",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -863,7 +863,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/remove-animations",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -886,7 +886,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/review-animations",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58"
+        "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58"
+        "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58"
+        "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "d06bf42745543a0ab7bf04b8059cc5fc62fa4f58"
+        "commit": "cdfa5215c53b0c4215a2cb791a9833d8dd1ea437"
       },
       "targets": [
         "claude-code",
@@ -1092,7 +1092,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/write-swift",
         "ref": "main",
-        "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
       },
       "targets": [
         "claude-code",
