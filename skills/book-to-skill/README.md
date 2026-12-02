@@ -232,7 +232,8 @@ The extractor tries tools in order per format and uses the first available. If n
 
 ```
 book-to-skill/
-├── SKILL.md                  # Skill definition + step-by-step generator spec
+├── SKILL.md                  # Skill definition + Steps 0-6 (input, extraction, cost estimate, destination)
+├── GENERATION.md             # Steps 7-11 + Update/Fold-in Workflow + Quality Rules — loaded on-demand
 ├── references/
 │   └── search-and-read.md    # Lazy-loaded Mode 2 MCP Search & Read protocol + setup
 ├── scripts/
@@ -247,7 +248,8 @@ book-to-skill/
 ├── tools/
 │   ├── discovery_tax.py      # Measures token cost vs context-dump / discovery loop
 │   ├── scan_generated_skill.py # Prompt-injection & safety scanner for generated skills
-│   └── validate_skill.py     # Checks generated SKILL.md across 6 host lenses
+│   ├── validate_skill.py     # Checks generated SKILL.md across 6 host lenses
+│   └── ground_check.py       # Fidelity gate: claims land in their chapters + counts match lists (Step 9.5b)
 ├── tests/                    # 1,100+ pytest tests (parsers, security, offline mock MCP E2E)
 ├── docs/
 │   ├── performance.md        # Measured benchmarks, discovery tax, cost

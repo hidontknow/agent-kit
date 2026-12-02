@@ -20,7 +20,7 @@
         "repo": "https://github.com/vercel-labs/agent-desktop",
         "path": "skills/agent-desktop",
         "ref": "main",
-        "commit": "43d839c169979447d3f2773193fc99e41ee7fcde"
+        "commit": "3f4e8f8b438afd12dc7b64bc4786cb16983a3265"
       },
       "targets": [
         "claude-code",
@@ -43,7 +43,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -66,7 +66,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate-expo",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -89,7 +89,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-performance",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -112,7 +112,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-vocabulary",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -135,7 +135,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/apple-design",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -158,7 +158,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/ask-sonner",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -180,7 +180,7 @@
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "b4af10bce50fdbcc996e02a7e86c6b3c39e0a6d2"
+        "commit": "9f2753ced13dff27a2f3db7861667aab207c730d"
       },
       "targets": [
         "claude-code",
@@ -203,7 +203,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/break-ui",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -226,7 +226,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/choreograph",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -264,7 +264,7 @@
       "id": "skill/colab-operator",
       "type": "skill",
       "name": "colab-operator",
-      "description": "Operate Google Colab environments via the `colab` CLI. Use when asked to create or manage GPU/TPU sessions, run Python/shell on a remote Colab VM, sync files, automate environment setup (packages, auth, Drive), or export session history.",
+      "description": "Operate Google Colab environments via the `colab` CLI. Use when asked to create or manage CPU, GPU or TPU sessions, run Python/shell on a remote Colab VM, sync files, automate environment setup (packages, auth, Drive), or export session history.",
       "tags": [],
       "origin": "collected",
       "path": "skills/colab-operator",
@@ -272,7 +272,7 @@
         "repo": "https://github.com/googlecolab/google-colab-cli",
         "path": "skills/colab-operator",
         "ref": "main",
-        "commit": "f7a72a3abd1f1fafa7ababed1c9e693e1c2057f1"
+        "commit": "5448102f77f977ce64cfae71627943246831fc94"
       },
       "targets": [
         "claude-code",
@@ -330,7 +330,7 @@
       "id": "skill/diagram-design",
       "type": "skill",
       "name": "diagram-design",
-      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, or schedule network diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.",
+      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.",
       "tags": [],
       "origin": "collected",
       "path": "skills/diagram-design",
@@ -338,7 +338,7 @@
         "repo": "https://github.com/cathrynlavery/diagram-design",
         "path": "skills/diagram-design",
         "ref": "main",
-        "commit": "8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9"
+        "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6"
       },
       "targets": [
         "claude-code",
@@ -361,7 +361,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/emil-design-eng",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -384,7 +384,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/find-animation-opportunities",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -407,7 +407,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/gestures",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "ae40691abc68c01e8ccab83c1fc09fc98d1fdcb4"
+        "commit": "2092e1c24b8102203af92643f17c15a9798e2819"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "ae40691abc68c01e8ccab83c1fc09fc98d1fdcb4"
+        "commit": "2092e1c24b8102203af92643f17c15a9798e2819"
       },
       "targets": [
         "claude-code",
@@ -498,7 +498,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/improve-animations",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -567,7 +567,7 @@
         "repo": "https://github.com/anthropics/skills",
         "path": "skills/mcp-builder",
         "ref": "main",
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+        "commit": "6e83444ffacecd38b93d1be8381967de84a427f6"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "68ec117a0c01581e96b1afe948d6548e283f1a91"
+        "commit": "57803b3a2e350468f3e4ddd114a8ea58448c456d"
       },
       "targets": [
         "claude-code",
@@ -613,7 +613,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/mobile-native",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "e1a0ffc4642579ca9cbb4bafd07dba611220f346"
+        "commit": "c87ea1b783ff99ec6ca0fcf7156259fc7ba88770"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "e1a0ffc4642579ca9cbb4bafd07dba611220f346"
+        "commit": "c87ea1b783ff99ec6ca0fcf7156259fc7ba88770"
       },
       "targets": [
         "claude-code",
@@ -797,7 +797,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/pick-ui-library",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -820,7 +820,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/prototype",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -863,7 +863,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/remove-animations",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -886,7 +886,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/review-animations",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "7b1e9c40f0042033583854927474c8b574982eaf"
+        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "7b1e9c40f0042033583854927474c8b574982eaf"
+        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "7b1e9c40f0042033583854927474c8b574982eaf"
+        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "7b1e9c40f0042033583854927474c8b574982eaf"
+        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
       },
       "targets": [
         "claude-code",
@@ -1092,7 +1092,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/write-swift",
         "ref": "main",
-        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+        "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
       },
       "targets": [
         "claude-code",
@@ -1115,7 +1115,7 @@
         "repo": "https://github.com/binarywang/WxJava",
         "path": "skills/wxjava-integration-guide",
         "ref": "develop",
-        "commit": "3c518e0108e02d9b379e4da12f2b46d65b153c44"
+        "commit": "41ce605378f41c3269fbf0efa40a69bbf6618125"
       },
       "targets": [
         "claude-code",

@@ -190,7 +190,7 @@ agent-kit install skill/my-skill --link   # 用软链接安装，边改边测
 | [`break-ui`](skills/break-ui) | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fi… | [collected](https://github.com/emilkowalski/skills) |
 | [`choreograph`](skills/choreograph) | Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what s… | [collected](https://github.com/emilkowalski/skills) |
 | [`chrome-extensions`](skills/chrome-extensions) | Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, … | [collected](https://github.com/GoogleChrome/modern-web-guidance) |
-| [`colab-operator`](skills/colab-operator) | Operate Google Colab environments via the `colab` CLI. Use when asked to create or manage GPU/TPU sessions, run Python/… | [collected](https://github.com/googlecolab/google-colab-cli) |
+| [`colab-operator`](skills/colab-operator) | Operate Google Colab environments via the `colab` CLI. Use when asked to create or manage CPU, GPU or TPU sessions, run… | [collected](https://github.com/googlecolab/google-colab-cli) |
 | [`conventional-commit`](skills/conventional-commit) | Write a Conventional Commits message for the staged changes. Use when the user asks to commit, write a commit message, … | original |
 | [`defuddle`](skills/defuddle) | Extract clean Markdown from HTML pages with Defuddle CLI. | [collected](https://github.com/kepano/obsidian-skills) |
 | [`diagram-design`](skills/diagram-design) | Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, s… | [collected](https://github.com/cathrynlavery/diagram-design) |
