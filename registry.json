@@ -20,7 +20,7 @@
         "repo": "https://github.com/vercel-labs/agent-desktop",
         "path": "skills/agent-desktop",
         "ref": "main",
-        "commit": "3f4e8f8b438afd12dc7b64bc4786cb16983a3265"
+        "commit": "b34d20658362b1e7e158b9f10a524032cbd3b813"
       },
       "targets": [
         "claude-code",
@@ -180,7 +180,7 @@
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "9f2753ced13dff27a2f3db7861667aab207c730d"
+        "commit": "7675fe1c59cd0999953a0935c5617185370724e9"
       },
       "targets": [
         "claude-code",
@@ -272,7 +272,7 @@
         "repo": "https://github.com/googlecolab/google-colab-cli",
         "path": "skills/colab-operator",
         "ref": "main",
-        "commit": "5448102f77f977ce64cfae71627943246831fc94"
+        "commit": "a28eb1b4ffef286daaf5c8b1c6e04af4f20ed02a"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "2092e1c24b8102203af92643f17c15a9798e2819"
+        "commit": "ba4bec19e75e736adaf30111a39d588bb214b61a"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "2092e1c24b8102203af92643f17c15a9798e2819"
+        "commit": "ba4bec19e75e736adaf30111a39d588bb214b61a"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "57803b3a2e350468f3e4ddd114a8ea58448c456d"
+        "commit": "070438eb823484675d5a01b82fe2f5f7c042dd2a"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "c87ea1b783ff99ec6ca0fcf7156259fc7ba88770"
+        "commit": "6cb640a24653c89834352d5d9c13952ccfdb9cfc"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "c87ea1b783ff99ec6ca0fcf7156259fc7ba88770"
+        "commit": "6cb640a24653c89834352d5d9c13952ccfdb9cfc"
       },
       "targets": [
         "claude-code",
@@ -909,7 +909,7 @@
         "repo": "https://github.com/Zleap-AI/SAG-Wiki",
         "path": "cli/skills/sag",
         "ref": "main",
-        "commit": "863cf57acd268e679570a54e6aa519a47ba466b5"
+        "commit": "4a708be05d5367bacf4c5e9930eceb3b46588e38"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
+        "commit": "bd19308df0e7962f127612c7586f1d5ad36656fd"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
+        "commit": "bd19308df0e7962f127612c7586f1d5ad36656fd"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
+        "commit": "bd19308df0e7962f127612c7586f1d5ad36656fd"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "0cd36f5a03a9a826bc1e9e6dffa4e7153f618ef4"
+        "commit": "bd19308df0e7962f127612c7586f1d5ad36656fd"
       },
       "targets": [
         "claude-code",
