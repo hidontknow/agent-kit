@@ -20,7 +20,7 @@
         "repo": "https://github.com/vercel-labs/agent-desktop",
         "path": "skills/agent-desktop",
         "ref": "main",
-        "commit": "76cee7d3800d2031c2b67da1f5f04b463ed88e2a"
+        "commit": "2740d38a7db1c438bbfc542f53f29d6c002c4545"
       },
       "targets": [
         "claude-code",
@@ -43,7 +43,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -66,7 +66,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate-expo",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -89,7 +89,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-performance",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -112,7 +112,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-vocabulary",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -135,7 +135,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/apple-design",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -158,7 +158,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/ask-sonner",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -180,7 +180,7 @@
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "4b9487a562bf06a7aa8e992a6d5f80690dc70281"
+        "commit": "9b81bceb3ea9637e1aaadc600957753a462c0054"
       },
       "targets": [
         "claude-code",
@@ -203,7 +203,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/break-ui",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -226,7 +226,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/choreograph",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -272,7 +272,7 @@
         "repo": "https://github.com/googlecolab/google-colab-cli",
         "path": "skills/colab-operator",
         "ref": "main",
-        "commit": "19e4fc21f1fa6b0cf6fc834e14ea7a88897e697f"
+        "commit": "c8e05b6538660dc4023160422b08636235337d2e"
       },
       "targets": [
         "claude-code",
@@ -338,7 +338,7 @@
         "repo": "https://github.com/cathrynlavery/diagram-design",
         "path": "skills/diagram-design",
         "ref": "main",
-        "commit": "28471cd234817497e551aac4bbbdd4120ea800ef"
+        "commit": "42b44c03130c9d73236f3a1d73536889e0865986"
       },
       "targets": [
         "claude-code",
@@ -361,7 +361,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/emil-design-eng",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -384,7 +384,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/find-animation-opportunities",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -407,7 +407,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/gestures",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "67b36e114e8c0a9b84f30719ade0d307207598a5"
+        "commit": "38686fcff7d9c1224bfe327c2cf4c4c9d9bd337f"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "67b36e114e8c0a9b84f30719ade0d307207598a5"
+        "commit": "38686fcff7d9c1224bfe327c2cf4c4c9d9bd337f"
       },
       "targets": [
         "claude-code",
@@ -498,7 +498,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/improve-animations",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "fd3f46ec364b4d88430c9dbe44d8f578a7cdb9b1"
+        "commit": "721c62930022216e2297a3406cb1a3cde70a613f"
       },
       "targets": [
         "claude-code",
@@ -613,7 +613,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/mobile-native",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "2ed0f2fc1ee624f4830843f6e0e7c960fbf1b582"
+        "commit": "b579d2e4155dd02fdd3c79fd900d4df1a0fba675"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "2ed0f2fc1ee624f4830843f6e0e7c960fbf1b582"
+        "commit": "b579d2e4155dd02fdd3c79fd900d4df1a0fba675"
       },
       "targets": [
         "claude-code",
@@ -797,7 +797,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/pick-ui-library",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -820,7 +820,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/prototype",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -863,7 +863,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/remove-animations",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -886,7 +886,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/review-animations",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
@@ -924,7 +924,7 @@
       "id": "skill/security-audit",
       "type": "skill",
       "name": "security-audit",
-      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
       "tags": [],
       "origin": "collected",
       "path": "skills/security-audit",
@@ -932,7 +932,7 @@
         "repo": "https://github.com/cloudflare/security-audit-skill",
         "path": "skills/security-audit",
         "ref": "main",
-        "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+        "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6"
       },
       "targets": [
         "claude-code",
@@ -947,7 +947,7 @@
       "id": "skill/solidcraft-checking",
       "type": "skill",
       "name": "solidcraft-checking",
-      "description": "Use alongside solidcraft-modeling and solidcraft-editing whenever you build, change or port a SolidCraft design. Checks for errors SolidCraft does not report (parameter ranges, every allowed value, exact STEP comparison), regression tests, designs kept in git, porting from build123d, CadQuery, OpenSCAD or STEP.",
+      "description": "Use alongside solidcraft-modeling and solidcraft-editing whenever you build, change or port a SolidCraft design. The build, check, fix loop (checks written before building, the analysis command for each), checks for errors SolidCraft does not report (parameter ranges, every allowed value, exact STEP comparison), regression tests, designs kept in git, porting from build123d, CadQuery, OpenSCAD or STEP.",
       "tags": [],
       "origin": "collected",
       "path": "skills/solidcraft-checking",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "4877c8d0261e127ddf364671152b96900dbef702"
+        "commit": "5fd5072447c9023fc029dec1084757d8dc168f09"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "4877c8d0261e127ddf364671152b96900dbef702"
+        "commit": "5fd5072447c9023fc029dec1084757d8dc168f09"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "4877c8d0261e127ddf364671152b96900dbef702"
+        "commit": "5fd5072447c9023fc029dec1084757d8dc168f09"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "4877c8d0261e127ddf364671152b96900dbef702"
+        "commit": "5fd5072447c9023fc029dec1084757d8dc168f09"
       },
       "targets": [
         "claude-code",
@@ -1092,7 +1092,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/write-swift",
         "ref": "main",
-        "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00"
+        "commit": "17a34418ac3085aa806f09be5669100ad13117a5"
       },
       "targets": [
         "claude-code",
