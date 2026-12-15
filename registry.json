@@ -272,7 +272,7 @@
         "repo": "https://github.com/googlecolab/google-colab-cli",
         "path": "skills/colab-operator",
         "ref": "main",
-        "commit": "c8e05b6538660dc4023160422b08636235337d2e"
+        "commit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7"
       },
       "targets": [
         "claude-code",
@@ -315,7 +315,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/defuddle",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "801fb60c7f7561ad8a86f45d62d9f1a6b7f81e9a"
+        "commit": "ce736a725c5b86307518b937fb46d375e2a373e5"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "801fb60c7f7561ad8a86f45d62d9f1a6b7f81e9a"
+        "commit": "ce736a725c5b86307518b937fb46d375e2a373e5"
       },
       "targets": [
         "claude-code",
@@ -521,7 +521,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/json-canvas",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -544,7 +544,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/knap",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "dc9597e2b9d3ab15b815e0732dadfcfd779a4613"
+        "commit": "3ab9611f6ceac382a6b6cef2751b7711812eac3a"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "05a8db32dcafce037796c84d41a29abdb110c33d"
+        "commit": "1c8a093ea465362ff341824b48850703310bc379"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "05a8db32dcafce037796c84d41a29abdb110c33d"
+        "commit": "1c8a093ea465362ff341824b48850703310bc379"
       },
       "targets": [
         "claude-code",
@@ -705,7 +705,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/obsidian-bases",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -728,7 +728,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/obsidian-cli",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -751,7 +751,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/obsidian-headless",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -774,7 +774,7 @@
         "repo": "https://github.com/kepano/obsidian-skills",
         "path": "plugins/obsidian/skills/obsidian-markdown",
         "ref": "main",
-        "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+        "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
       },
       "targets": [
         "claude-code",
@@ -932,7 +932,7 @@
         "repo": "https://github.com/cloudflare/security-audit-skill",
         "path": "skills/security-audit",
         "ref": "main",
-        "commit": "7b3fe06630fed9f0f613164e3482ff68eb3731a9"
+        "commit": "8304034de403082b389a20eeef0e19ad4bc2078c"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "3e69fd83c1fc334ee1181a7c43e751ae90cb697c"
+        "commit": "8de2943c0532aff410a5dda97a4926837232489a"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "3e69fd83c1fc334ee1181a7c43e751ae90cb697c"
+        "commit": "8de2943c0532aff410a5dda97a4926837232489a"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "3e69fd83c1fc334ee1181a7c43e751ae90cb697c"
+        "commit": "8de2943c0532aff410a5dda97a4926837232489a"
       },
       "targets": [
         "claude-code",
@@ -1016,7 +1016,7 @@
       "id": "skill/solidcraft-modeling",
       "type": "skill",
       "name": "solidcraft-modeling",
-      "description": "Use when building a new part, enclosure, bracket, plate, flange or any other 3D solid in SolidCraft through its MCP server (tools such as batch, execute, measure, screenshot), or when a SolidCraft session is using many tool calls or tokens.",
+      "description": "Use when building a new part, enclosure, bracket, plate, flange or any other 3D solid in SolidCraft through its MCP server (tools such as find_commands, call_command, batch, measure, screenshot), or when a SolidCraft session is using many tool calls or tokens.",
       "tags": [],
       "origin": "collected",
       "path": "skills/solidcraft-modeling",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "3e69fd83c1fc334ee1181a7c43e751ae90cb697c"
+        "commit": "8de2943c0532aff410a5dda97a4926837232489a"
       },
       "targets": [
         "claude-code",
