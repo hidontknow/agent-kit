@@ -180,7 +180,7 @@
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "47ebe3b06f741a4c751766adc3bb3ebf34a546ff"
+        "commit": "b5e41347341942cc8e6529946599e226271838d6"
       },
       "targets": [
         "claude-code",
@@ -338,7 +338,7 @@
         "repo": "https://github.com/cathrynlavery/diagram-design",
         "path": "skills/diagram-design",
         "ref": "main",
-        "commit": "ff5f21a83c6d9376c111024d0fa8f375c01627fd"
+        "commit": "95425ddeaa260935288e498ac36f1a8a7cbd90e6"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "813b630ca6878ca6b7508c2c6a65177bdfd55f0a"
+        "commit": "98f977dd4f7e128c4037fa71658a9a2816fd0e07"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "813b630ca6878ca6b7508c2c6a65177bdfd55f0a"
+        "commit": "98f977dd4f7e128c4037fa71658a9a2816fd0e07"
       },
       "targets": [
         "claude-code",
@@ -475,7 +475,7 @@
       "source": {
         "repo": "https://github.com/blader/humanizer",
         "path": "",
-        "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab"
+        "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "b2f728f9e09f7371c7c15f83c2596c860cf7b4d1"
+        "commit": "cf062a0c0d944174a28f8f4e31bf5ab6487f3f3d"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "b2f728f9e09f7371c7c15f83c2596c860cf7b4d1"
+        "commit": "cf062a0c0d944174a28f8f4e31bf5ab6487f3f3d"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "7695870a874cd7c1f9a8721e78779d18648b27be"
+        "commit": "2e491893c44ccba5a02a3b73c9a316710ae1a458"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "7695870a874cd7c1f9a8721e78779d18648b27be"
+        "commit": "2e491893c44ccba5a02a3b73c9a316710ae1a458"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "7695870a874cd7c1f9a8721e78779d18648b27be"
+        "commit": "2e491893c44ccba5a02a3b73c9a316710ae1a458"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "7695870a874cd7c1f9a8721e78779d18648b27be"
+        "commit": "2e491893c44ccba5a02a3b73c9a316710ae1a458"
       },
       "targets": [
         "claude-code",
@@ -1115,7 +1115,7 @@
         "repo": "https://github.com/binarywang/WxJava",
         "path": "skills/wxjava-integration-guide",
         "ref": "develop",
-        "commit": "ab4b519163b6d8a70044ad1bbbc8d826de458b1f"
+        "commit": "6a76e26430310406cd278469a818d53909489274"
       },
       "targets": [
         "claude-code",
