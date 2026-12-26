@@ -173,14 +173,14 @@
       "id": "skill/book-to-skill",
       "type": "skill",
       "name": "book-to-skill",
-      "description": "Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search <query>`), extracting frameworks, mental models, principles, techniques, and anti-patterns. Use via GitHub Copilot CLI, Amp, Claude Code, Hermes Agent, OpenCode, or OpenClaw to study a document or apply an author's frameworks.",
+      "description": "Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search 'Pro Git'`), extracting frameworks, mental models, principles, techniques, and anti-patterns. Use via GitHub Copilot CLI, Amp, Claude Code, Hermes Agent, OpenCode, or OpenClaw to study a document or apply an author's frameworks.",
       "tags": [],
       "origin": "collected",
       "path": "skills/book-to-skill",
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "f1ff43e4f0f940a45731b7736efd36a087c4a713"
+        "commit": "c5eb6e85934d9abd1fdc33fafb266a2c78ef13c8"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "06576d8708e7181d3ba20e5b368cd1123db7e1cd"
+        "commit": "8f42b98ebe43f4477dd593c121284f19313b1bc3"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "06576d8708e7181d3ba20e5b368cd1123db7e1cd"
+        "commit": "8f42b98ebe43f4477dd593c121284f19313b1bc3"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "ba0b33642c007c6220157a5d570bf758e8b0632c"
+        "commit": "64ccb79c3b10ca01f56dbddbcb5104a351e8c800"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "ba0b33642c007c6220157a5d570bf758e8b0632c"
+        "commit": "64ccb79c3b10ca01f56dbddbcb5104a351e8c800"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "0b976da3bc2406ccde5b057f049805e1a13a8ab6"
+        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "0b976da3bc2406ccde5b057f049805e1a13a8ab6"
+        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "0b976da3bc2406ccde5b057f049805e1a13a8ab6"
+        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "0b976da3bc2406ccde5b057f049805e1a13a8ab6"
+        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
       },
       "targets": [
         "claude-code",
@@ -1069,7 +1069,7 @@
       "source": {
         "repo": "https://github.com/uTools-Labs/utools-plugin-dev-skill",
         "path": "",
-        "commit": "d22b700dcbbb06910fff28da6958f5f147ce5a63"
+        "commit": "881448ac6b12ef0b6b3ab068ffe144528de583d8"
       },
       "targets": [
         "claude-code",

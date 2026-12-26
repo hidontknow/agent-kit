@@ -1,6 +1,6 @@
 # Sharp 图片处理
 
-[Sharp](https://sharp.pixelplumbing.com/) 是一个高性能的 Node.js 图像处理库。uTools 已内置 Sharp v0.35.3，插件应用无需额外安装即可通过 `utools.sharp()` 创建 Sharp 实例，进行图片处理、格式转换、图片合成等操作。
+[Sharp](https://sharp.pixelplumbing.com/) 是一个高性能的 Node.js 图像处理库。uTools 已内置 Sharp v0.35.6，插件应用无需额外安装即可通过 `utools.sharp()` 创建 Sharp 实例，进行图片处理、格式转换、图片合成等操作。
 
 ## `utools.sharp([input], [options])`
 

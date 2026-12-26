@@ -141,7 +141,7 @@ const features = utools.getFeatures(["code-1", "code-2"]);
 console.log(features);
 ```
 
-## `utools.setFeature(feature)`
+## `utools.setFeature(feature, options?)`
 
 设置动态功能。
 
@@ -150,21 +150,29 @@ console.log(features);
 ### 类型定义
 
 ```ts
-function setFeature(feature: Feature): void;
+function setFeature(
+  feature: Feature,
+  options?: {
+    runtime?: boolean;
+  }
+): void;
 ```
 
 ### 参数
 
-- `feature`：要设置的功能对象，参考 [`Feature` 类型定义](#def-feature)
+- `feature`：要设置的功能对象，参考 [`Feature` 类型定义](#def-feature)。
+- `options`：可选配置。
+  - `runtime`：是否设置为运行时动态功能，默认为 `false`。默认情况下，动态功能会被持久化。
+    - `true`：功能仅在插件应用运行期间有效，退出后自动移除。
 
 ### 示例
+
+**1. 设置持久化动态功能**
 
 ```js
 utools.setFeature({
   code: Date.now().toString(),
   description: "测试动态功能",
-  // "icon": "res/xxx.png",
-  // "icon": "data:image/png;base64,xxx...",
   cmds: [
     "测试",
     {
@@ -174,6 +182,20 @@ utools.setFeature({
   ]
 });
 ```
+
+**2. 设置运行时动态功能**
+
+```js
+utools.setFeature({
+  code: "send-to-device",
+  description: "发送到 XXX 设备",
+  cmds: ["发送到 XXX 设备"]
+}, {
+  runtime: true
+});
+```
+
+适用于需要根据实时状态动态注册功能的场景。例如，插件应用监听设备在线状态，当某个设备上线时，注册对应的「发送到 XXX 设备」功能；设备下线时，可移除该功能。
 
 ## `utools.removeFeature(code)`
 

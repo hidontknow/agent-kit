@@ -236,6 +236,7 @@ version: 1.0.0
 | [复制](references/api-reference/copy.md) | 复制文本、图片、文件到系统剪贴板，读取剪贴板文件 | `copyText`、`copyImage`、`copyFile`、`getCopiedFiles` |
 | [输入](references/api-reference/input.md) | 向外部应用粘贴文本/图片/文件、模拟用户键盘输入、拖拽文件 | `hideMainWindowPasteText`、`hideMainWindowPasteFile`、`hideMainWindowPasteImage`、`hideMainWindowTypeString`、`startDrag` |
 | [屏幕](references/api-reference/screen.md) | 显示器信息、截图、取色、坐标转换、录屏源 | `captureDisplay`、`screenCapture`、`screenColorPick`、`getAllDisplays`、`getCursorScreenPoint`、`screenToDipPoint`、`desktopCaptureSources` |
+| [本地加密](references/api-reference/encrypt.md) | 本地数据加密与解密，保护敏感信息及业务数据加密密钥 | `localEncrypt`、`localDecrypt` |
 | [AI 能力](references/api-reference/ai.md) | 调用大模型、注册工具供 Function Calling / AI Agent 调用 | `utools.ai`、`registerTool` |
 | [动态功能](references/api-reference/features.md) | 运行时动态创建、获取、删除功能 | `getFeatures`、`setFeature`、`removeFeature` |
 | [定时任务](references/api-reference/schedule.md) | 请求创建、查询、删除后台定时任务 | `requestSchedule`、`getSchedules`、`removeSchedule` |
@@ -257,6 +258,7 @@ version: 1.0.0
 | 用户数据 | `utools.db` |
 | 本地存储 / 本地应用数据 | `getPluginLocalDataPath` |
 | 临时数据 | `getPluginTempPath` |
+| API Key / 敏感密钥存储 | `utools.localEncrypt` + `getPluginLocalDataPath` |
 | 后台自动执行 / 定时任务 | `requestSchedule` + `onScheduleTrigger` |
 | 网页自动化 | `utools.ubrowser` |
 | AI 模型调用 / AI 能力 | `utools.ai` |

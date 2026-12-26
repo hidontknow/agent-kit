@@ -2,7 +2,7 @@
 
 `preload.js` 是插件应用连接「前端界面」与「本地能力」的桥接层。
 
-当 `plugin.json` 配置了 `preload` 字段后，uTools 会在插件应用主界面加载前预加载指定的 JavaScript 文件。`preload.js` 运行在具有本地能力的上下文中，可以使用 Node.js 原生模块、第三方 Node.js 模块、Electron 渲染进程 API 以及 uTools API，并通过 `window` 对象向前端暴露自定义接口。
+当 `plugin.json` 配置了 `preload` 字段时，uTools 会在插件应用主界面加载前执行指定的 JavaScript 脚本。`preload.js` 运行在具有本地能力的上下文中，可以使用 Node.js 原生模块、第三方 Node.js 模块、Electron 渲染进程 API 以及 uTools API，并通过 `window` 对象向前端暴露自定义接口。
 
 preload 桥接层可调用的能力：
 
