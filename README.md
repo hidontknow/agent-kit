@@ -194,13 +194,13 @@ agent-kit install skill/my-skill --link   # 用软链接安装，边改边测
 | [`conventional-commit`](skills/conventional-commit) | Write a Conventional Commits message for the staged changes. Use when the user asks to commit, write a commit message, … | original |
 | [`defuddle`](skills/defuddle) | Extract clean Markdown from HTML pages with Defuddle CLI. | [collected](https://github.com/kepano/obsidian-skills) |
 | [`diagram-design`](skills/diagram-design) | Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, s… | [collected](https://github.com/cathrynlavery/diagram-design) |
-| [`emil-design-eng`](skills/emil-design-eng) | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible d… | [collected](https://github.com/emilkowalski/skills) |
+| [`emil-design-eng`](skills/emil-design-eng) | Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something shoul… | [collected](https://github.com/emilkowalski/skills) |
 | [`find-animation-opportunities`](skills/find-animation-opportunities) | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it p… | [collected](https://github.com/emilkowalski/skills) |
 | [`gestures`](skills/gestures) | Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing… | [collected](https://github.com/emilkowalski/skills) |
 | [`gpui-kit`](skills/gpui-kit) | How to build desktop applications with GPUI Kit, the Rust framework published as the gpui-kit crate (GPUI plus gpui_kit… | [collected](https://github.com/longbridge/gpui-kit) |
 | [`gpui-kit-design-guides`](skills/gpui-kit-design-guides) | The normative Design Guides for GPUI Kit desktop applications. Read in full before designing or changing any screen, la… | [collected](https://github.com/longbridge/gpui-kit) |
 | [`humanizer`](skills/humanizer) | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose… | [collected](https://github.com/blader/humanizer) |
-| [`improve-animations`](skills/improve-animations) | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-con… | [collected](https://github.com/emilkowalski/skills) |
+| [`improve-animations`](skills/improve-animations) | Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or … | [collected](https://github.com/emilkowalski/skills) |
 | [`json-canvas`](skills/json-canvas) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas f… | [collected](https://github.com/kepano/obsidian-skills) |
 | [`knap`](skills/knap) | Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, tur… | [collected](https://github.com/kepano/obsidian-skills) |
 | [`mcp-builder`](skills/mcp-builder) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external service… | [collected](https://github.com/anthropics/skills) |
@@ -227,7 +227,7 @@ agent-kit install skill/my-skill --link   # 用软链接安装，边改边测
 | [`untangle-codebase`](skills/untangle-codebase) | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and d… | [collected](https://github.com/caldoai/skills) |
 | [`utools-plugin-dev`](skills/utools-plugin-dev) | 开发和维护 uTools 插件应用时使用。适用于已有插件项目的功能实现、代码修改、uTools API 集成、问题排查与开发规范查询。 | [collected](https://github.com/uTools-Labs/utools-plugin-dev-skill) |
 | [`write-swift`](skills/write-swift) | How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@con… | [collected](https://github.com/emilkowalski/skills) |
-| [`wxjava-integration-guide`](skills/wxjava-integration-guide) | 为 Java、Spring Boot 或 Solon 项目生成可验证的 WxJava 接入方案，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时。 | [collected](https://github.com/binarywang/WxJava) |
+| [`wxjava-integration-guide`](skills/wxjava-integration-guide) | 为 Java、Spring Boot 或 Solon 项目规划、实施和验证 WxJava 接入，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时，包… | [collected](https://github.com/binarywang/WxJava) |
 
 #### agents (2)
 

@@ -5,7 +5,7 @@ WxJava 微信开发：为 Java / Spring Boot / Solon 项目生成公众号、小
 
 | 类型 | 名称 | 说明 | 来源 |
 | --- | --- | --- | --- |
-| skill | `wxjava-integration-guide` | 为 Java、Spring Boot 或 Solon 项目生成可验证的 WxJava 接入方案，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时。 | [binarywang/WxJava](https://github.com/binarywang/WxJava/tree/develop/skills/wxjava-integration-guide) · Apache-2.0 |
+| skill | `wxjava-integration-guide` | 为 Java、Spring Boot 或 Solon 项目规划、实施和验证 WxJava 接入，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时，包括小程序登录与手机号、公众号网页授权与消息回复、JSAPI 下单、支付回调、退款和企业微信应用消息。 | [binarywang/WxJava](https://github.com/binarywang/WxJava/tree/develop/skills/wxjava-integration-guide) · Apache-2.0 |
 
 ## 安装
 

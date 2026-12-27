@@ -58,7 +58,7 @@
       "id": "skill/animate-expo",
       "type": "skill",
       "name": "animate-expo",
-      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `emil-design-eng`.",
       "tags": [],
       "origin": "collected",
       "path": "skills/animate-expo",
@@ -66,7 +66,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animate-expo",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -112,7 +112,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/animation-vocabulary",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -135,7 +135,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/apple-design",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -158,7 +158,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/ask-sonner",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -180,7 +180,7 @@
       "source": {
         "repo": "https://github.com/virgiliojr94/book-to-skill",
         "path": "",
-        "commit": "c5eb6e85934d9abd1fdc33fafb266a2c78ef13c8"
+        "commit": "ef3421a7a25f858c45e86119afc33eaba158de8e"
       },
       "targets": [
         "claude-code",
@@ -195,7 +195,7 @@
       "id": "skill/break-ui",
       "type": "skill",
       "name": "break-ui",
-      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use improve-animations.",
       "tags": [],
       "origin": "collected",
       "path": "skills/break-ui",
@@ -203,7 +203,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/break-ui",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -226,7 +226,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/choreograph",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -338,7 +338,7 @@
         "repo": "https://github.com/cathrynlavery/diagram-design",
         "path": "skills/diagram-design",
         "ref": "main",
-        "commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+        "commit": "987b52658a9dd4f1677a9fdd44c26c41d259bda4"
       },
       "targets": [
         "claude-code",
@@ -353,7 +353,7 @@
       "id": "skill/emil-design-eng",
       "type": "skill",
       "name": "emil-design-eng",
-      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a popover, dropdown, tooltip, modal, toast, button, or card, or when asked what would make a component or page feel better. For React Native use animate-expo.",
       "tags": [],
       "origin": "collected",
       "path": "skills/emil-design-eng",
@@ -361,7 +361,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/emil-design-eng",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -407,7 +407,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/gestures",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "8f42b98ebe43f4477dd593c121284f19313b1bc3"
+        "commit": "5dcda2f1f83fc86c9bb41ca90a0a58bf26e54d87"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "8f42b98ebe43f4477dd593c121284f19313b1bc3"
+        "commit": "5dcda2f1f83fc86c9bb41ca90a0a58bf26e54d87"
       },
       "targets": [
         "claude-code",
@@ -490,7 +490,7 @@
       "id": "skill/improve-animations",
       "type": "skill",
       "name": "improve-animations",
-      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+      "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupted, when there's too much animation, or to find what should animate and doesn't. For building one new animation use emil-design-eng.",
       "tags": [],
       "origin": "collected",
       "path": "skills/improve-animations",
@@ -498,7 +498,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/improve-animations",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "89b3b354b947a4a19d5f729591f52c4542526eb4"
+        "commit": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1"
       },
       "targets": [
         "claude-code",
@@ -605,7 +605,7 @@
       "id": "skill/mobile-native",
       "type": "skill",
       "name": "mobile-native",
-      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use emil-design-eng; for React Native use animate-expo.",
       "tags": [],
       "origin": "collected",
       "path": "skills/mobile-native",
@@ -613,7 +613,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/mobile-native",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "64ccb79c3b10ca01f56dbddbcb5104a351e8c800"
+        "commit": "e89cf5ff3eede5eb614814305775af6fe3307ca0"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "64ccb79c3b10ca01f56dbddbcb5104a351e8c800"
+        "commit": "e89cf5ff3eede5eb614814305775af6fe3307ca0"
       },
       "targets": [
         "claude-code",
@@ -797,7 +797,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/pick-ui-library",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -820,7 +820,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/prototype",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -909,7 +909,7 @@
         "repo": "https://github.com/Zleap-AI/SAG-Wiki",
         "path": "cli/skills/sag",
         "ref": "main",
-        "commit": "5fdc636170182e32e8de796d242f710c92a0f34d"
+        "commit": "97fa6a28df16102b8512f9dd57f3b048a07fc844"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
+        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
+        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
+        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "e5dbdcde309ddb6089e0bb2cc84c11d274b94a33"
+        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
       },
       "targets": [
         "claude-code",
@@ -1092,7 +1092,7 @@
         "repo": "https://github.com/emilkowalski/skills",
         "path": "skills/write-swift",
         "ref": "main",
-        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+        "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
       },
       "targets": [
         "claude-code",
@@ -1107,7 +1107,7 @@
       "id": "skill/wxjava-integration-guide",
       "type": "skill",
       "name": "wxjava-integration-guide",
-      "description": "为 Java、Spring Boot 或 Solon 项目生成可验证的 WxJava 接入方案，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时。",
+      "description": "为 Java、Spring Boot 或 Solon 项目规划、实施和验证 WxJava 接入，包括模块选择、BOM、配置、最小调用代码以及单/多账号集成。适用于用户要求接入公众号、小程序、支付、企业微信、开放平台、视频号或微信小店时，包括小程序登录与手机号、公众号网页授权与消息回复、JSAPI 下单、支付回调、退款和企业微信应用消息。",
       "tags": [],
       "origin": "collected",
       "path": "skills/wxjava-integration-guide",
@@ -1115,7 +1115,7 @@
         "repo": "https://github.com/binarywang/WxJava",
         "path": "skills/wxjava-integration-guide",
         "ref": "develop",
-        "commit": "8dfd6fe35076a2737cf99fd1cec69ed14c50ba7a"
+        "commit": "ae54c94b232ff31b5821bac83f9bfd6bd715f047"
       },
       "targets": [
         "claude-code",
