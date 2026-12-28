@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "5dcda2f1f83fc86c9bb41ca90a0a58bf26e54d87"
+        "commit": "418ca9386eed10fc33e1d2bf778fb987180366b5"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "5dcda2f1f83fc86c9bb41ca90a0a58bf26e54d87"
+        "commit": "418ca9386eed10fc33e1d2bf778fb987180366b5"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "e89cf5ff3eede5eb614814305775af6fe3307ca0"
+        "commit": "73a65255a7e7efd6df5344f8e415e7b1a46295f0"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "e89cf5ff3eede5eb614814305775af6fe3307ca0"
+        "commit": "73a65255a7e7efd6df5344f8e415e7b1a46295f0"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
+        "commit": "11b19878896e874b90f81d5c0abcb13580db4e5c"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
+        "commit": "11b19878896e874b90f81d5c0abcb13580db4e5c"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
+        "commit": "11b19878896e874b90f81d5c0abcb13580db4e5c"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "6f4363d34848def6ac1f7e10976e933d46389bdb"
+        "commit": "11b19878896e874b90f81d5c0abcb13580db4e5c"
       },
       "targets": [
         "claude-code",
@@ -1115,7 +1115,7 @@
         "repo": "https://github.com/binarywang/WxJava",
         "path": "skills/wxjava-integration-guide",
         "ref": "develop",
-        "commit": "ae54c94b232ff31b5821bac83f9bfd6bd715f047"
+        "commit": "74e1da2197d0b29c6980639d17ff33ccfbbe1e02"
       },
       "targets": [
         "claude-code",
