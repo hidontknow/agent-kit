@@ -155,11 +155,11 @@
       "repo": "https://github.com/cathrynlavery/diagram-design",
       "ref": "main",
       "path": "skills/diagram-design",
-      "commit": "917cb1c9ad547d7a30fa8be2cfbc2e94ec5c49cb",
-      "hash": "sha256:da4ba2dbae9a6643022ff33a8ab783c40f4a2f3538a385b1305866b8322b74c0",
+      "commit": "53c31583f133f4688563c1801725712152f3729f",
+      "hash": "sha256:5a712c611839ce362b3c6d681f7741ae8f93e54a7ee9fb0c6baf0705fbc04b80",
       "license": "MIT",
       "addedAt": "2026-11-09",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/emil-design-eng": {
       "repo": "https://github.com/emilkowalski/skills",
@@ -195,21 +195,21 @@
       "repo": "https://github.com/longbridge/gpui-kit",
       "ref": "main",
       "path": "skills/gpui-kit",
-      "commit": "ce6fb7755a3536444d081508a67e26d1907759f2",
-      "hash": "sha256:ec8d12f5cdc2afedc6dc0a8c25d21630f3d42a2c3ec285331a1d6c12a3367e83",
+      "commit": "1f2938c2a321dfd5de0bdfd0c8f8d88200d35048",
+      "hash": "sha256:b0cb712a8775cfb36b57d993e85613d0e6389598c55f8a924b35512a35dd5a22",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/gpui-kit-design-guides": {
       "repo": "https://github.com/longbridge/gpui-kit",
       "ref": "main",
       "path": "skills/gpui-kit-design-guides",
-      "commit": "ce6fb7755a3536444d081508a67e26d1907759f2",
+      "commit": "1f2938c2a321dfd5de0bdfd0c8f8d88200d35048",
       "hash": "sha256:6455128a4503a36cdfaf47a2b7e86c54e599600132e76a6575d08ee3f0536703",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/humanizer": {
       "repo": "https://github.com/blader/humanizer",
@@ -272,10 +272,10 @@
       "repo": "https://github.com/google/skills",
       "ref": "main",
       "path": "skills/developers/migrate-to-rust",
-      "commit": "ecdd166e795623cab30a97e4dcda8ea1bdf9c812",
+      "commit": "aa26401c87c91299c5482fe141509b6f802979a5",
       "hash": "sha256:58ec141b7afa134bfe2e713e4bd8b93bae005e0540bf062290f30d8b5ffa8e40",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2026-12-30",
       "license": "Apache-2.0"
     },
     "skill/mobile-native": {
@@ -302,21 +302,21 @@
       "repo": "https://github.com/longbridge/nsh",
       "ref": "main",
       "path": "skills/nsh",
-      "commit": "36fe2acc597a6179781a5ea4e2dd15b87f921383",
-      "hash": "sha256:091d9e2f3703c65ce8d302174f119970f9a4c47eceabe616bb8a2eb8e1af54c4",
+      "commit": "4dc292282f0a872d11f943bcfb594005a8d94230",
+      "hash": "sha256:ec6ad3a28a085ddd91b0087f816ff82feee0484d1f0e92059c160d6a4ad1f8d9",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/nsh-design-guides": {
       "repo": "https://github.com/longbridge/nsh",
       "ref": "main",
       "path": "skills/nsh-design-guides",
-      "commit": "36fe2acc597a6179781a5ea4e2dd15b87f921383",
+      "commit": "4dc292282f0a872d11f943bcfb594005a8d94230",
       "hash": "sha256:e7c4e516f741c9f56cfdfb33399746722ae852d3d5406fa42638258d0be44832",
       "license": "Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/obsidian-bases": {
       "repo": "https://github.com/kepano/obsidian-skills",
@@ -402,11 +402,11 @@
       "repo": "https://github.com/Zleap-AI/SAG-Wiki",
       "ref": "main",
       "path": "cli/skills/sag",
-      "commit": "97fa6a28df16102b8512f9dd57f3b048a07fc844",
-      "hash": "sha256:cdf0f7f0982b0a59e26573dfcd42ed09f707ef6ffb7ddbcea21acadf705f55e7",
+      "commit": "c2c7437522953f66d86b973fc2c96c8729db25a3",
+      "hash": "sha256:9b1404aab1227fba5dea3654a715dc4de8fd02a5887fe8a2d1b774d8b509ecf4",
       "license": "MIT",
       "addedAt": "2026-11-10",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-30"
     },
     "skill/security-audit": {
       "repo": "https://github.com/cloudflare/security-audit-skill",
@@ -422,41 +422,41 @@
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-checking",
-      "commit": "0e4d6e365f5921bdde01d1ca19bf20f742f20333",
-      "hash": "sha256:43d804bd4906099c461958be52d7f244510eb52f79fe959112f7cd82397ebfd4",
+      "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5",
+      "hash": "sha256:ec0f0448d975ad1f4d0ade3e692a0d2e1e052e68ad57bfe2d01aeaa7f950db28",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/solidcraft-editing": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-editing",
-      "commit": "0e4d6e365f5921bdde01d1ca19bf20f742f20333",
-      "hash": "sha256:42c47a06fd70cbc6584a0a23e36dd712d665b7e4cdc422f5d2033d0ec6b11eac",
+      "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5",
+      "hash": "sha256:0cad0773b5a88124a3a4746ab59c71d423feb7fc5973e44c05a96e6420de0e22",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/solidcraft-mechanisms": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-mechanisms",
-      "commit": "0e4d6e365f5921bdde01d1ca19bf20f742f20333",
+      "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5",
       "hash": "sha256:0fbf6a12f6492d5ef108ceccdeed8165f4c65e45ea3c747bbbffcebbce313393",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/solidcraft-modeling": {
       "repo": "https://github.com/tangency-labs/solidcraft",
       "ref": "main",
       "path": "skills/solidcraft-modeling",
-      "commit": "0e4d6e365f5921bdde01d1ca19bf20f742f20333",
-      "hash": "sha256:93ab46443713d0e807086cb8f6b39695a858e785c8169d274dbb4fc88076611f",
+      "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5",
+      "hash": "sha256:79bd73533d11a0fd8c8372dc778a409cd0feae4cc4afc3eff35e50e2f3922307",
       "license": "MIT OR Apache-2.0",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29"
+      "updatedAt": "2026-12-30"
     },
     "skill/untangle-codebase": {
       "repo": "https://github.com/caldoai/skills",
@@ -491,10 +491,10 @@
       "repo": "https://github.com/binarywang/WxJava",
       "ref": "develop",
       "path": "skills/wxjava-integration-guide",
-      "commit": "58ceafed498b2b71e2ed518931aed4b2b6b92295",
+      "commit": "55f36aa713bd9674e9605e90b77ccb1b45523dea",
       "hash": "sha256:5dba2d9f1eecbc82456d4f7ecc15bbc9946da215e92d10da90d709f6235e7567",
       "addedAt": "2026-11-06",
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2026-12-30",
       "license": "Apache-2.0"
     }
   }
