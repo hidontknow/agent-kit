@@ -20,7 +20,7 @@
         "repo": "https://github.com/vercel-labs/agent-desktop",
         "path": "skills/agent-desktop",
         "ref": "main",
-        "commit": "433a9ca3624e44ebdd56827e9b5017fb19803a32"
+        "commit": "8b256fa03b012b605d99cb41831a88fcafebfe5f"
       },
       "targets": [
         "claude-code",
@@ -330,7 +330,7 @@
       "id": "skill/diagram-design",
       "type": "skill",
       "name": "diagram-design",
-      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding.",
+      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid (punch card), heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding.",
       "tags": [],
       "origin": "collected",
       "path": "skills/diagram-design",
@@ -338,7 +338,7 @@
         "repo": "https://github.com/cathrynlavery/diagram-design",
         "path": "skills/diagram-design",
         "ref": "main",
-        "commit": "53c31583f133f4688563c1801725712152f3729f"
+        "commit": "faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f"
       },
       "targets": [
         "claude-code",
@@ -430,7 +430,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit",
         "ref": "main",
-        "commit": "1f2938c2a321dfd5de0bdfd0c8f8d88200d35048"
+        "commit": "d7af3dc90e25c7498484402b2b96ee67eb0ce970"
       },
       "targets": [
         "claude-code",
@@ -453,7 +453,7 @@
         "repo": "https://github.com/longbridge/gpui-kit",
         "path": "skills/gpui-kit-design-guides",
         "ref": "main",
-        "commit": "1f2938c2a321dfd5de0bdfd0c8f8d88200d35048"
+        "commit": "d7af3dc90e25c7498484402b2b96ee67eb0ce970"
       },
       "targets": [
         "claude-code",
@@ -475,7 +475,7 @@
       "source": {
         "repo": "https://github.com/blader/humanizer",
         "path": "",
-        "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121"
+        "commit": "4440bf266fc1958ed52729e830c0c9139f6dbfc3"
       },
       "targets": [
         "claude-code",
@@ -590,7 +590,7 @@
         "repo": "https://github.com/google/skills",
         "path": "skills/developers/migrate-to-rust",
         "ref": "main",
-        "commit": "aa26401c87c91299c5482fe141509b6f802979a5"
+        "commit": "6b178b3d204f26def0ba36df99090e288b3ed469"
       },
       "targets": [
         "claude-code",
@@ -659,7 +659,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh",
         "ref": "main",
-        "commit": "4dc292282f0a872d11f943bcfb594005a8d94230"
+        "commit": "1258cd1cc391280e8738b62ab4f3976df683f0f1"
       },
       "targets": [
         "claude-code",
@@ -682,7 +682,7 @@
         "repo": "https://github.com/longbridge/nsh",
         "path": "skills/nsh-design-guides",
         "ref": "main",
-        "commit": "4dc292282f0a872d11f943bcfb594005a8d94230"
+        "commit": "1258cd1cc391280e8738b62ab4f3976df683f0f1"
       },
       "targets": [
         "claude-code",
@@ -955,7 +955,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-checking",
         "ref": "main",
-        "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5"
+        "commit": "50711ff1fb25f256f1fae97f69cb5acae60a88d3"
       },
       "targets": [
         "claude-code",
@@ -978,7 +978,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-editing",
         "ref": "main",
-        "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5"
+        "commit": "50711ff1fb25f256f1fae97f69cb5acae60a88d3"
       },
       "targets": [
         "claude-code",
@@ -1001,7 +1001,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-mechanisms",
         "ref": "main",
-        "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5"
+        "commit": "50711ff1fb25f256f1fae97f69cb5acae60a88d3"
       },
       "targets": [
         "claude-code",
@@ -1024,7 +1024,7 @@
         "repo": "https://github.com/tangency-labs/solidcraft",
         "path": "skills/solidcraft-modeling",
         "ref": "main",
-        "commit": "6bd4f8ebfa7ab119e8cd663a6d4a5ed74ae655f5"
+        "commit": "50711ff1fb25f256f1fae97f69cb5acae60a88d3"
       },
       "targets": [
         "claude-code",
@@ -1115,7 +1115,7 @@
         "repo": "https://github.com/binarywang/WxJava",
         "path": "skills/wxjava-integration-guide",
         "ref": "develop",
-        "commit": "55f36aa713bd9674e9605e90b77ccb1b45523dea"
+        "commit": "9a99075f702c8d82bc81a20cd5da6c82bb025a56"
       },
       "targets": [
         "claude-code",
