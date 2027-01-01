@@ -124,10 +124,10 @@ def estimate_tokens(text: str) -> int:
 # Also French/German/Italian/Dutch/Vietnamese chapter words (chapitre/kapitel/
 # capitolo/hoofdstuk/chương), matching the ToC languages added alongside. "ch.?"
 # stays last so the longer words match in full. Captures the number (bounded to
-# 1..99 — drops years like "2025.") and whatever follows it on the line, so we
+# three digits — drops years like "2025.") and whatever follows it on the line, so we
 # can reject prose.
 _EXPLICIT_CHAPTER = re.compile(
-    r"^\s*(?:chapter|unit|lesson|module|lecture|part|chapitre|kapitel|cap[ií]tulo|capitolo|hoofdstuk|chương|ch\.?)\s*(?:(\d{1,2})|(?P<roman>[IVXLCDMivxlcdm]{1,7}))\b(?P<rest>.*)$",
+    r"^\s*(?:chapter|unit|lesson|module|lecture|part|chapitre|kapitel|cap[ií]tulo|capitolo|hoofdstuk|chương|ch\.?)\s*(?:(\d{1,3})|(?P<roman>[IVXLCDMivxlcdm]{1,7}))\b(?P<rest>.*)$",
     re.IGNORECASE,
 )
 # A heading's number is followed by end-of-line, punctuation (“. : - —“), or a
@@ -1202,6 +1202,24 @@ def chapter_line_ranges(
     if not starts:
         return []
 
+    # Bare contents rows can match every heading, before or after the body.
+    # Prefer the widest complete sequence, keeping the first on ties. A
+    # partial initial match retains its existing ranges and warnings.
+    if len(starts) == len(chapter_titles) and len(starts) > 1:
+        while cursor < len(lines):
+            candidate = []
+            for title in chapter_titles:
+                line_index = _find_outline_chapter_start(lines, title, cursor)
+                # A split heading can point back to the preceding marker.
+                if line_index is None or line_index < cursor:
+                    break
+                candidate.append((title, line_index))
+                cursor = line_index + 1
+            if len(candidate) < len(starts):
+                break
+            if candidate[-1][1] - candidate[0][1] > starts[-1][1] - starts[0][1]:
+                starts = candidate
+
     ranges: list[dict[str, int | str]] = []
     for index, (title, start_line) in enumerate(starts):
         next_start = starts[index + 1][1] if index + 1 < len(starts) else len(lines)
@@ -1743,8 +1761,16 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
         print(f"Extracting ebook with Calibre: {input_str}")
         text = extract_with_ebook_convert(input_str)
         if text is None or not text.strip():
+            # A missing ebook-convert was already rejected above, so here it ran
+            # and failed (DRM, a corrupt file); "Install Calibre" would be wrong
+            # advice. Re-check PATH only for the rare case it vanished mid-run.
+            if not shutil.which("ebook-convert"):
+                raise ExtractionError(
+                    f"Could not extract text from {ext}. Install Calibre and ensure ebook-convert is on PATH."
+                )
             raise ExtractionError(
-                f"Could not extract text from {ext}. Install Calibre and ensure ebook-convert is on PATH."
+                f"ebook-convert ran but could not convert {input_path.name} "
+                "(see its message above; DRM-protected or corrupt files fail this way)."
             )
         method = "ebook-convert"
         pages = 0
